@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;700&display=swap');
+
+:root {
+    --dourado: #C19A6B;
+    --pergaminho: #F5F0E6;
+    --marrom: #5C4033;
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #ffd700;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--pergaminho);
+    color: var(--marrom);
+}
+
+header {
+    background-color: #fff;
+    border-bottom: 2px solid var(--dourado);
+}
+
+
+section {
+    padding-bottom: 5rem;
+}
+
+
+.nav-link {
+    color: var(--marrom);
+    font-weight: 600;
+}
+
+.inicio-fundo {
+    background-image: url('img/pergaminho-textura.jpg'); /* fundo que remete a papel antigo */
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* imagem de destaque */
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 40rem;
+    height: auto;
+}
+
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+
+.botao-inicio {
+    background-color: var(--dourado);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.display-4 {
+    font-family: 'EB Garamond', serif;
+    text-shadow: 2px 2px var(--dourado);
+}
+
+
+#humanismo {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/ornamento-renascentista.png') top right no-repeat,
+                url('img/ornamento-renascentista.png') bottom left no-repeat;
+    background-size: 120px 120px;
+}
+
+
+h2 {
+    font-family: 'EB Garamond', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--marrom);
+    border-bottom: 2px solid var(--dourado);
+    display: inline-block;
+    padding-bottom: 0.3em;
+}
+
+#galeria {
+    background-color: #EFE9E1;
+}
+
+.fundo-galeria {
+    background: url('img/ornamento-galeria.png') bottom right no-repeat;
+    background-size: 140px 140px;
+}
+
+#contato {
+    background-image: url('img/pergaminho-textura.jpg');
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid var(--dourado);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    color: var(--marrom);
+}
+
+.formulario button {
+    background-color: var(--dourado);
+    border: none;
+    font-weight: bold;
+    color: white;
+}
+
+.form-control {
+    background-color: #F5F0E6;
+    border: 1px solid var(--dourado);
+}
+
+/* acessibilidade */
+.menu-acessibilidade{
+    position: fixed;
+    top:2rem;
+    right:20px;
+    z-index: 1000;
+}
+
+.rotacao-botao{
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade{
+    margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button{
+    margin-bottom: 5px;
+}
+.apresenta-lista{
+    display: none;
+}
+
+.alto-contraste{
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario{
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link{
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary{
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo)
+}
+
+.alto-contraste #humanismo {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-fundo);
+}
+.alto-contraste .fundo-galeria {
+    background: none;
+}
